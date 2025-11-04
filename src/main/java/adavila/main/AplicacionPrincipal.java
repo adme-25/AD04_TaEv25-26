@@ -44,7 +44,7 @@ public class AplicacionPrincipal {
 				}
 				case 6:{
 					System.out.println("Has seleccionado Cancelar reserva");
-					
+					ReservaService.cancelarReserva(teclado);
 					break;
 				}
 				case 7:{
@@ -57,9 +57,7 @@ public class AplicacionPrincipal {
 					break;
 				}
 			}
-			
 		} while (seleccion != 8);
-
 	}
 	
 	public static int menu(Scanner teclado) {

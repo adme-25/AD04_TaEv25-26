@@ -23,7 +23,6 @@ public class Viaje {
 	@GeneratedValue(strategy = GenerationType.IDENTITY)
 	@Column(name = "id")
 		private int id;
-	
 	@Column(name = "destino")
 		private String destino;
 	@Column(name = "origen")
@@ -32,13 +31,13 @@ public class Viaje {
 		private Date fechaHora;
 	@Column(name = "plazas")
 		private int plazas;
+	
 	@ManyToOne
 	@JoinColumn (name = "conductor_id")
 	   	private Conductor conductor;
 	
 	@OneToMany (cascade = { CascadeType.PERSIST, CascadeType.MERGE, CascadeType.REFRESH })
 	List <Reserva> reservas = new ArrayList<>();
-
 
 	public Viaje() {
 		super();
